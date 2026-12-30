@@ -6,7 +6,7 @@
 
 One file. Launch it and play.
 
-[Download the latest version](../../releases/latest) · [Telegram](https://t.me/shiavu)
+[Download the latest version](../../releases/latest) · [Telegram](https://t.me/EntireLauncher)
 
 <img src="assets/launcher.png" alt="Entire Launcher" width="820">
 
